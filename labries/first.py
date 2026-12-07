@@ -18,3 +18,21 @@ print(np.zeros((3,3)))
 print(np.ones((2,3)))
 print(np.arange(1,11))
 print(np.linspace(0,100,5))     #5 stand for 5 parts or 5 chunks
+
+
+print(mark[:,1])        #mark of second subject (column)
+print(mark[0])          #mark of first student
+print(mark[1,2])        #mark of second student value at 2nd row , 3rd column
+print(mark[0:2,:])      #mark of first 2 student
+
+#artimatic operation
+print(mark+5)           # add 5 to every element of every
+print(mark*2)
+print(mark-2)
+print(mark/2)
+
+#aggeration function
+print(mark.sum())
+print(mark.mean())
+print(mark.min())
+print(mark.max())
