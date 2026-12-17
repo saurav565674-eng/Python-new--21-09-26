@@ -31,4 +31,19 @@ if result:
     print(result.group(2))
     print(result.group(3))
 
-    
+text6="cat catgeory scatter cat"
+print(re.findall(r"\bcat\b",text6))
+
+text7="<p>hello</p><p>world</p>"
+print(re.findall(r"<.*>",text7))
+print(re.findall(r'<.*?>',text7))
+
+text8="PYTHON python PyTHon"
+print(re.findall(r'python',text8,re.IGNORECASE))
+
+
+text9="Python is easy. Python is powerful"
+print(re.search(r'Python',text9))
+print(re.findall(r'Python',text9))
+print(re.sub(r'Python','Java',text9))
+print(re.split(r'\s+',text9))
