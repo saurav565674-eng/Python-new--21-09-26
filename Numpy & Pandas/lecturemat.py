@@ -87,3 +87,4 @@ plt.title("Distribution of Student marks")
 plt.xlabel("marks")
 plt.ylabel("Frequency")
 plt.show()
+
