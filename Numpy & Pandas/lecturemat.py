@@ -55,3 +55,15 @@ plt.legend()
 plt.ylim(0,100)
 plt.grid(True)
 plt.show()
+
+plt.scatter(
+    sub_avg,
+    sub_avg[:5],
+    color="orange",
+    s=100
+)
+plt.title("scatter plot demonstration")
+plt.xlabel("subject average")
+plt.ylabel("student average")
+plt.grid(True)
+plt.show()
