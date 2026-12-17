@@ -66,3 +66,10 @@ plt.xlabel("OrderID")
 plt.ylabel("Revenue")
 plt.grid(False)
 plt.show()
+
+
+# #Extract total_bill & tip as numpy arrays
+# detect missing values in tip and total_bills
+# fill missing tip with median 
+# rankcustormer by tip percentage
+# scatter plot :total bill vs tip

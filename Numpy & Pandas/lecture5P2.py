@@ -37,4 +37,3 @@ plt.title('scatter plot : total bill vs tip')
 plt.grid(True)
 plt.show()
 
-#create numpy array of total crashes from dataset.

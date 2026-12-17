@@ -47,3 +47,12 @@ print(re.search(r'Python',text9))
 print(re.findall(r'Python',text9))
 print(re.sub(r'Python','Java',text9))
 print(re.split(r'\s+',text9))
+
+text0="400 INR,600 INR,500 INR,"
+pattern=r"\d+(?= INR)"
+print(re.findall(pattern,text0))
+
+text0="400 INR,600 INR,500 USD,"
+pattern=r"\d+(?! INR)"
+print(re.findall(pattern,text0))
+
