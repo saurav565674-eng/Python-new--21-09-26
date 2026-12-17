@@ -18,3 +18,25 @@ plt.xlabel("Category")
 plt.ylabel("Revenue")
 plt.xticks(rotation=30)
 plt.show()
+
+#pie chart
+cat_qty=df.groupby("Category")["Quantity"].sum()
+plt.pie(cat_qty,
+        labels=cat_qty.index,
+        autopct="%1.11f%%",
+        startangle=90
+        )
+plt.title("category wise quantity sold")
+plt.show()
+
+plt.hist(
+    df["Price"],
+    bins=6,
+    color="orange",
+    edgecolor="green"
+)
+plt.title("distributiob of product price")
+plt.xlabel("product price")
+plt.ylabel("no.of product")
+plt.show()
+
