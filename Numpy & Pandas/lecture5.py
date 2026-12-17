@@ -40,3 +40,15 @@ plt.xlabel("product price")
 plt.ylabel("no.of product")
 plt.show()
 
+plt.scatter(
+    df["Quantity"],
+    df["Revenue"],
+    
+    color="green",
+    s=80
+)
+plt.title("Quantity vs Revenue")
+plt.xlabel("Quantity")
+plt.ylabel("Revenue")
+plt.grid(True)
+plt.show()
