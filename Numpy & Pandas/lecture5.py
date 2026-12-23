@@ -1,6 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
-df=pd.read_csv("sales.csv")
+from pathlib import Path
+df = pd.read_csv(Path(__file__).with_name("sales.csv"))
 
 df["Revenue"]=df["Quantity"]*df["Price"]
 print(df)
